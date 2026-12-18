@@ -1,0 +1,17 @@
+{
+  "name": "reb-construction-permit-procedure",
+  "displayName": "Chuẩn bị hồ sơ xin Giấy phép xây dựng và điều chỉnh giấy phép",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-construction-permit-procedure",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ xin Giấy phép xây dựng và điều chỉnh giấy phép - kiểm tra đối tượng phải xin phép hoặc được miễn Giấy phép xây dựng (GPXD) | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-construction-permit-procedure cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-construction-permit-procedure"
+  ]
+}
